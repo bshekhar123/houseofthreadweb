@@ -1,0 +1,111 @@
+.loader-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: var(--premium-blue-deep);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.loader-glitch-bg {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(var(--white-5) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.3;
+}
+
+.loader-portal {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loader-svg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.loader-logo-core {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    z-index: 10;
+}
+
+.loader-img-main {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.loader-text-v3 {
+    margin-top: 4rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quote-box {
+    margin-bottom: 2rem;
+    max-width: 25rem;
+}
+
+.quote-text-v3 {
+    font-family: var(--font-outfit);
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.loader-scanner-line {
+    width: 15rem;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--premium-blue), transparent);
+    margin-bottom: 1.5rem;
+}
+
+.loader-brand-v3 {
+    font-family: var(--font-inter);
+    color: var(--premium-blue);
+    font-size: 0.625rem;
+    letter-spacing: 0.5em;
+    font-weight: 700;
+}
+
+.loader-progress-v3 {
+    position: absolute;
+    bottom: 4rem;
+    width: 200px;
+    height: 2px;
+    background: var(--white-10);
+}
+
+.progress-fill-v3 {
+    height: 100%;
+    background: var(--premium-blue);
+    box-shadow: 0 0 10px var(--premium-blue);
+}
+
+@media (max-width: 768px) {
+    .loader-portal {
+        width: 200px;
+        height: 200px;
+    }
+
+    .loader-logo-core {
+        width: 60px;
+        height: 60px;
+    }
+}

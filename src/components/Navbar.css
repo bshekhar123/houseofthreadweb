@@ -1,0 +1,330 @@
+.navbar-container {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 50;
+    transition: all 0.5s ease;
+}
+
+.navbar-scrolled {
+    background-color: #020617 !important;
+    /* Force deep dark on scrolled/internal */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 0.85rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-transparent {
+    background-color: transparent;
+    padding: 2rem 0;
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.nav-links {
+    display: none;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+    .nav-links {
+        display: flex;
+    }
+}
+
+.nav-link {
+    font-family: var(--font-outfit);
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white);
+    transition: color var(--transition-base);
+}
+
+.nav-link:hover {
+    color: var(--premium-blue);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    color: var(--white);
+}
+
+.nav-action-btn {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    transition: color var(--transition-base);
+}
+
+.nav-action-btn:hover {
+    color: var(--premium-blue);
+}
+
+.cart-icon-wrapper {
+    position: relative;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: var(--premium-blue);
+    color: var(--white);
+    font-size: 10px;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.nav-center-bridge {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 0 4rem;
+    transition: all 0.5s ease;
+}
+
+.nav-center-bridge.expanded {
+    max-width: 600px;
+}
+
+.nav-search-form {
+    display: flex;
+    align-items: center;
+    background: #020617;
+    /* Slate 950 - Deep Premium Blue/Black */
+    border-radius: 100px;
+    padding: 0.5rem 1.5rem;
+    width: 100%;
+}
+
+.nav-search-input {
+    background: none;
+    border: none;
+    color: var(--white);
+    font-family: var(--font-outfit);
+    font-size: 0.875rem;
+    width: 100%;
+    outline: none;
+    padding: 0.5rem 0;
+}
+
+.nav-search-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.nav-search-inner-btn {
+    background: none;
+    border: none;
+    color: var(--white);
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+.nav-search-inner-btn:hover {
+    opacity: 1;
+}
+
+/* Mobile Sidebar System */
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
+
+.mobile-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 85%;
+    max-width: 320px;
+    height: 100%;
+    background-color: var(--white);
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+    height: 180px;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    background-color: #020617;
+    /* Solid dark blue for header */
+}
+
+.sidebar-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 0.9;
+}
+
+.sidebar-close-v4 {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    color: var(--slate-900);
+    z-index: 2;
+}
+
+.sidebar-nav {
+    flex: 1;
+    padding: 1rem 0;
+    overflow-y: auto;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 1.25rem 1.75rem;
+    text-decoration: none;
+    color: var(--slate-900);
+    border-bottom: 1px solid var(--slate-100);
+    transition: all 0.2s ease;
+}
+
+.sidebar-link:active {
+    background-color: var(--slate-50);
+}
+
+.link-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--slate-50);
+    color: var(--slate-600);
+    margin-right: 1.25rem;
+}
+
+.link-text {
+    flex: 1;
+    font-family: var(--font-outfit);
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+.link-arrow {
+    color: var(--slate-300);
+    opacity: 0;
+    transform: translateX(-5px);
+    transition: all 0.3s ease;
+}
+
+.sidebar-link:active .link-arrow {
+    opacity: 1;
+    transform: translateX(0);
+    color: var(--premium-blue);
+}
+
+.sidebar-footer {
+    padding: 2rem 1.75rem;
+    background: var(--slate-50);
+    border-top: 1px solid var(--slate-100);
+}
+
+.sidebar-contact {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.sidebar-contact a {
+    text-decoration: none;
+    color: var(--slate-900);
+    font-family: var(--font-outfit);
+    font-weight: 600;
+    font-size: 0.938rem;
+}
+
+.sidebar-copyright {
+    font-size: 0.75rem;
+    color: var(--slate-400);
+    font-family: var(--font-outfit);
+}
+
+@media (min-width: 768px) {
+    .mobile-hidden {
+        display: flex !important;
+    }
+}
+
+.nav-logo {
+    text-decoration: none;
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+.brand-text {
+    font-family: var(--font-cinzel);
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: var(--white);
+    background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+    .lg-hidden {
+        display: none !important;
+    }
+}
+
+@media (max-width: 1024px) {
+    .mobile-hidden {
+        display: none !important;
+    }
+
+    .nav-center-bridge {
+        padding: 0 1rem;
+    }
+
+    .nav-center-bridge.expanded {
+        padding: 0;
+    }
+
+    .brand-text {
+        font-size: 1rem;
+        letter-spacing: 0.05em;
+    }
+}

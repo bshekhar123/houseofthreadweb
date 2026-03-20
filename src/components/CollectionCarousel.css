@@ -1,0 +1,162 @@
+/* CollectionCarousel.css */
+.collection-carousel-section {
+    padding: 0;
+    background-color: var(--white);
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    background-color: var(--premium-blue-deep);
+}
+
+.carousel-slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-image-container {
+    position: absolute;
+    inset: 0;
+}
+
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.slide-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(70deg, rgba(2, 6, 23, 0.9) 30%, transparent 100%);
+}
+
+.slide-content {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 4rem;
+}
+
+.slide-subtitle {
+    font-family: var(--font-inter);
+    font-size: 0.875rem;
+    letter-spacing: 0.4em;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.slide-title {
+    font-family: var(--font-outfit);
+    font-size: 5rem;
+    color: var(--white);
+    margin-bottom: 2.5rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.slide-btn {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: none;
+    border: 1px solid var(--white-20);
+    padding: 1.25rem 2.5rem;
+    color: var(--white);
+    font-family: var(--font-outfit);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slide-btn:hover {
+    background-color: var(--white);
+    color: var(--premium-blue-deep);
+    border-color: var(--white);
+}
+
+.carousel-nav {
+    position: absolute;
+    bottom: 3rem;
+    left: 4rem;
+    right: 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 20;
+}
+
+.carousel-nav-btn {
+    background: none;
+    border: 1px solid var(--white-20);
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-nav-btn:hover {
+    border-color: var(--white);
+    background-color: var(--white-10);
+}
+
+.carousel-pagination {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.pagination-dot {
+    width: 1.5rem;
+    height: 2px;
+    background-color: var(--white-20);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pagination-dot.active {
+    background-color: var(--white);
+    width: 3rem;
+}
+
+@media (max-width: 768px) {
+    .slide-title {
+        font-size: 3rem;
+    }
+
+    .slide-content {
+        padding: 0 2rem;
+    }
+
+    .carousel-nav {
+        left: 2rem;
+        right: 2rem;
+    }
+
+    .slide-overlay {
+        background: linear-gradient(to bottom, transparent, rgba(2, 6, 23, 0.9) 90%);
+    }
+
+    .slide-content {
+        text-align: center;
+        padding-top: 20vh;
+    }
+
+    .slide-btn {
+        margin: 0 auto;
+    }
+}

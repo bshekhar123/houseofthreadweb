@@ -1,0 +1,395 @@
+.product-detail-section {
+    padding: 8rem 0 6rem;
+    background-color: var(--white);
+}
+
+.detail-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+    .detail-container {
+        flex-direction: row;
+        gap: 6rem;
+    }
+}
+
+.detail-gallery {
+    width: 100%;
+}
+
+@media (min-width: 1024px) {
+    .detail-gallery {
+        width: 60%;
+    }
+}
+
+.main-image-wrapper {
+    position: relative;
+    aspect-ratio: 4/5;
+    background-color: var(--premium-gray-50);
+    overflow: hidden;
+}
+
+.gallery-main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3rem;
+    height: 3rem;
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color var(--transition-base);
+    z-index: 10;
+}
+
+.gallery-nav-btn:hover {
+    background-color: var(--white);
+}
+
+.gallery-nav-prev {
+    left: 1.5rem;
+}
+
+.gallery-nav-next {
+    right: 1.5rem;
+}
+
+.gallery-indicators {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.75rem;
+}
+
+.gallery-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: rgba(30, 58, 138, 0.2);
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-dot-active {
+    width: 2rem;
+    background-color: var(--premium-blue);
+}
+
+.thumbnail-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+    .thumbnail-grid {
+        gap: 1rem;
+    }
+}
+
+.thumbnail-btn {
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border: 2px solid transparent;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    transition: border-color var(--transition-base);
+}
+
+.thumbnail-btn-active {
+    border-color: var(--premium-blue);
+}
+
+.thumbnail-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Info Section */
+.detail-info {
+    width: 100%;
+}
+
+@media (min-width: 1024px) {
+    .detail-info {
+        width: 40%;
+    }
+}
+
+.detail-category {
+    font-family: var(--font-outfit);
+    font-size: 0.625rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: rgba(30, 58, 138, 0.4);
+    margin-bottom: 1rem;
+}
+
+.detail-title {
+    font-size: 2.25rem;
+    line-height: 1.1;
+    color: var(--premium-blue-dark);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+    .detail-title {
+        font-size: 3.5rem;
+    }
+}
+
+.detail-price {
+    font-size: 2rem;
+    color: var(--premium-blue);
+    margin-bottom: 2.5rem;
+}
+
+.detail-description {
+    color: rgba(30, 58, 138, 0.6);
+    line-height: 1.8;
+    font-family: var(--font-inter);
+    margin-bottom: 2.5rem;
+}
+
+.size-selection {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(30, 58, 138, 0.1);
+    margin-bottom: 3rem;
+}
+
+.size-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.size-label {
+    font-family: var(--font-outfit);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.size-guide-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    color: rgba(30, 58, 138, 0.4);
+    cursor: pointer;
+    transition: color var(--transition-base);
+}
+
+.size-guide-btn:hover {
+    color: var(--premium-blue);
+}
+
+.size-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .size-grid {
+        gap: 1rem;
+    }
+}
+
+.size-btn {
+    padding: 0.75rem 0;
+    border: 1px solid rgba(30, 58, 138, 0.1);
+    background: none;
+    font-family: var(--font-outfit);
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.size-btn:hover {
+    border-color: var(--premium-blue);
+}
+
+.size-btn-active {
+    background-color: var(--premium-blue-deep);
+    color: var(--white);
+    border-color: var(--premium-blue-deep);
+}
+
+.add-to-bag-btn {
+    width: 100%;
+    height: 4rem;
+    background-color: var(--white);
+    border: 1px solid var(--premium-blue-dark);
+    color: var(--premium-blue-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 0.8125rem;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.add-to-bag-btn:hover {
+    background-color: var(--premium-blue-dark);
+    color: var(--white);
+}
+
+.buy-now-btn-v2 {
+    width: 100%;
+    height: 4rem;
+    background-color: var(--premium-blue-dark);
+    border: none;
+    color: var(--white);
+    padding: 0;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.buy-now-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    font-family: var(--font-outfit);
+    font-size: 0.8125rem;
+    letter-spacing: 0.3em;
+    font-weight: 800;
+    background: linear-gradient(90deg, var(--premium-blue-dark), var(--premium-blue), var(--premium-blue-dark));
+    background-size: 200% 100%;
+    animation: gradient-shift 4s linear infinite;
+}
+
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+/* WhatsApp Message choice popup Styles */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(2, 6, 23, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.5rem;
+}
+
+.popup-content {
+    background-color: var(--white);
+    width: 100%;
+    max-width: 450px;
+    padding: 2.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.popup-accent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: var(--premium-blue);
+}
+
+.popup-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: none;
+    border: none;
+    color: rgba(30, 58, 138, 0.4);
+    cursor: pointer;
+}
+
+.popup-title {
+    font-size: 1.5rem;
+    color: var(--premium-blue-dark);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.popup-desc {
+    color: rgba(30, 58, 138, 0.6);
+    font-size: 0.875rem;
+    margin-bottom: 2rem;
+}
+
+.message-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.message-btn {
+    width: 100%;
+    padding: 1rem;
+    text-align: left;
+    background: none;
+    border: 1px solid rgba(30, 58, 138, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.message-btn:hover {
+    border-color: var(--premium-blue);
+    background-color: rgba(30, 58, 138, 0.05);
+}
+
+.message-text {
+    font-size: 0.875rem;
+    color: var(--premium-blue-dark);
+}
+
+.message-icon {
+    color: var(--premium-blue);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.message-btn:hover .message-icon {
+    opacity: 1;
+}
